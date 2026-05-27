@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amour Cool | The Art of Refined Refreshment</title>
+  <meta name="description" content="Discover Amour Cool, a delicate fusion of pure botanicals and velvet textures, crafted for those who seek more than just a drink.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌸</text></svg>">
+  
+  <!-- Premium Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- CSS Styling -->
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <!-- Preloader Screen -->
+  <div id="loader" class="loader-container">
+    <div class="loader-content">
+      <div class="loader-icon">🌸</div>
+      <h1 class="loader-title">AMOUR COOL</h1>
+      <h2 class="loader-subtitle">REFINED REFRESHMENT</h2>
+      <div class="loader-bar-bg">
+        <div id="loader-progress-bar" class="loader-bar-fill"></div>
+      </div>
+      <div id="loader-text" class="loader-percentage">Preloading frames: 0%</div>
+    </div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="luxury-nav">
+    <div class="nav-container">
+      <a href="#" class="logo">Amour Cool</a>
+      
+      <nav class="nav-links">
+        <a href="#" class="nav-link active">Shop</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#philosophy" class="nav-link">Our Story</a>
+        <a href="#signature" class="nav-link">Journal</a>
+        <a href="#newsletter" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <!-- Shopping Bag Icon -->
+        <a href="#" class="icon-link" title="Cart">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+        </a>
+        <!-- User Icon -->
+        <a href="#" class="icon-link" title="Profile">
+          <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+        </a>
+        <a href="#signature" class="btn btn-navy">Shop Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Sticky Canvas Container (Fixed Full-Screen Background) -->
+  <div class="hero-canvas-wrapper">
+    <canvas id="animation-canvas"></canvas>
+    <div class="canvas-glow-overlay"></div>
+  </div>
+
+  <!-- Main Website Content -->
+  <main class="main-wrapper">
+    
+    <!-- Hero Section (Full-screen viewport) -->
+    <section class="hero-section" id="hero">
+      <div class="hero-centered-content" id="hero-text-overlay">
+        <h1 class="hero-title">Amul Kool Rose Milk</h1>
+        <p class="hero-subheading">Exotic. Refreshing. Smooth.</p>
+        
+        <div class="scroll-indicator">
+          <span class="mouse">
+            <span class="wheel"></span>
+          </span>
+          <span class="scroll-text">Scroll to Splash</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exceptional by Nature Section -->
+    <section class="features-section" id="features">
+      <div class="features-container">
+        <h2 class="section-title">Exceptional by Nature</h2>
+        
+        <div class="features-grid">
+          <!-- Card 1: Pure Botanicals -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                <path d="M2 17l10 5 10-5"></path>
+                <path d="M2 12l10 5 10-5"></path>
+              </svg>
+            </div>
+            <h3>Pure Botanicals</h3>
+            <p>Ethically sourced roses and rare botanicals distilled into every elegant bottle.</p>
+          </div>
+
+          <!-- Card 2: Velvet Texture -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+              </svg>
+            </div>
+            <h3>Velvet Texture</h3>
+            <p>A smooth, luxurious mouthfeel that lingers long after the first sip.</p>
+          </div>
+
+          <!-- Card 3: Artisanal Craft -->
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <h3>Artisanal Craft</h3>
+            <p>Small-batch production ensures the highest standards of quality and refinement.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="philosophy-section" id="philosophy">
+      <div class="philosophy-container">
+        <!-- Philosophy Left (Image) -->
+        <div class="philosophy-image-container">
+          <img src="/assets/philosophy_glass.png" alt="Refined Rose Drink in Glass" class="philosophy-image">
+        </div>
+        
+        <!-- Philosophy Right (Content) -->
+        <div class="philosophy-text-content">
+          <span class="sub-label">THE AMOUR COOL PHILOSOPHY</span>
+          <h2 class="philosophy-title">A Legacy of Liquid Luxury</h2>
+          
+          <blockquote class="philosophy-quote">
+            "We believe that every moment of refreshment should be a sensory journey."
+          </blockquote>
+          
+          <p class="philosophy-desc-1">
+            Founded in the pursuit of the perfect palate, Amour Cool bridges the gap between traditional refreshment and modern artisanal luxury. Our journey began in the heritage rose gardens of the south, where we discovered the transformative power of real botanicals.
+          </p>
+          <p class="philosophy-desc-2">
+            Today, every bottle of Amour Cool represents our commitment to the discerning consumer who values transparency, craftsmanship, and an uncompromising standard of taste.
+          </p>
+          
+          <a href="#" class="btn-arrow-link">
+            Discover the Process 
+            <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Series Section -->
+    <section class="signature-section" id="signature">
+      <div class="signature-card">
+        <!-- Signature Left -->
+        <div class="signature-text-content">
+          <h2 class="signature-title">Rose: The Signature Series</h2>
+          <p class="signature-description">
+            Cooling, floral, and unmistakably premium. Our Rose flavor uses steam-distilled damask rose water for an authentic experience.
+          </p>
+          
+          <ul class="signature-checklist">
+            <li>
+              <span class="check-icon">✓</span>
+              <span>No artificial colorings</span>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <span>Reduced calorie botanical blend</span>
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              <span>Sustainably sourced glass packaging</span>
+            </li>
+          </ul>
+        </div>
+        
+        <!-- Signature Right (Display static render frame 212) -->
+        <div class="signature-image-container">
+          <img src="/frames/ezgif-frame-212.jpg" alt="Amour Cool Rose Bottle render" class="signature-image">
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section" id="newsletter">
+      <div class="newsletter-container">
+        <h2 class="newsletter-title">Join the Elite Refreshment Club</h2>
+        <p class="newsletter-description">
+          Subscribe to receive exclusive access to new seasonal releases, artisanal recipes, and private tasting events.
+        </p>
+        
+        <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for joining!');">
+          <input type="email" placeholder="Email Address" required class="newsletter-input">
+          <button type="submit" class="btn btn-navy">Subscribe</button>
+        </form>
+        
+        <p class="newsletter-privacy">Respecting your privacy. Unsubscribe anytime.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="luxury-footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <a href="#" class="footer-logo">Amour Cool</a>
+      </div>
+      
+      <div class="footer-center">
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Shipping &amp; Returns</a>
+          <a href="#">Wholesale</a>
+          <a href="#">Contact Us</a>
+        </div>
+      </div>
+      
+      <div class="footer-right">
+        <!-- Social Icons -->
+        <div class="footer-socials">
+          <a href="#" class="social-link" title="Instagram">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#" class="social-link" title="Twitter">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+            </svg>
+          </a>
+          <a href="#" class="social-link" title="Facebook">
+            <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p class="copyright">&copy; 2024 Amour Cool. All rights reserved. Crafted for the discerning palate.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Animation Control Switcher (Play / Pause Timeline Drawer) -->
+  <button id="hud-toggle-btn" class="hud-toggle-trigger" title="Open Animation Sandbox Controls">
+    <span class="hud-toggle-icon">⚙</span>
+    <span class="hud-toggle-text">Play Splash</span>
+  </button>
+
+  <!-- Interactive HUD Dashboard (Slides up when toggled) -->
+  <div class="interactive-hud" id="animation-hud">
+    <div class="hud-header">
+      <h4>Animation Sandbox</h4>
+      <button id="hud-close-btn" class="hud-close-trigger">&times;</button>
+    </div>
+    <div class="hud-container">
+      <div class="hud-left">
+        <button id="btn-play-pause" class="hud-btn">
+          <span class="icon-play">▶</span>
+          <span class="icon-pause hidden">❚❚</span>
+          <span class="btn-text">Auto Play</span>
+        </button>
+        <div class="speed-control-container hidden" id="speed-controls">
+          <span class="hud-label">Speed:</span>
+          <select id="select-speed" class="hud-select">
+            <option value="0.5">0.5x</option>
+            <option value="1" selected>1.0x</option>
+            <option value="1.5">1.5x</option>
+            <option value="2">2.0x</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="hud-center">
+        <div class="scrubber-wrapper">
+          <span class="hud-label">Scrubber:</span>
+          <input type="range" id="frame-scrubber" min="0" max="210" value="0" class="hud-slider">
+        </div>
+      </div>
+
+      <div class="hud-right">
+        <div id="frame-counter" class="frame-counter">Frame: <span id="current-frame-num">0</span> / 210</div>
+        <button id="btn-gyro-toggle" class="hud-btn toggle-active" title="Tilt image slightly with mouse movement">
+          <span class="btn-text">3D Depth</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Bundle -->
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
